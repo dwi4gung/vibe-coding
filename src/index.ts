@@ -1,6 +1,7 @@
 import { Elysia } from "elysia";
 import { env } from "./config/env";
 import { healthRoutes } from "./routes/health";
+import { usersRoute } from "./routes/users-route";
 
 export const app = new Elysia()
   .onError(({ code, error, set }) => {
@@ -25,7 +26,8 @@ export const app = new Elysia()
     status: "running",
     environment: env.NODE_ENV,
   }))
-  .use(healthRoutes);
+  .use(healthRoutes)
+  .use(usersRoute);
 
 if (import.meta.main) {
   app.listen(env.PORT);
