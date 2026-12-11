@@ -1,4 +1,4 @@
-- Buatkan issue.md, berisi planing untuk membuat ini :
+1. Buatkan issue.md, berisi planing untuk membuat ini :
 Buat project baru di folder ini
 Menggunakan Bun
 Dan gunakan dependency :
@@ -9,6 +9,56 @@ Jangan terlalu low level atau detail
 Cukup instruksikan secara high level
 Nanti documen planning nya akan digunakan oleh Programmer atau model yang lebih murah untuk diimplementasikan
 
-- submit issue.md sebagai github issue baru
-- kerjakan issue tersebut dengan agen yg lebih murah
-- buatkan pull request ke branch main di github atas perubahan ini
+2. submit issue.md sebagai github issue baru
+3. kerjakan issue tersebut dengan agen yg lebih murah
+4. buatkan pull request ke branch main di github atas perubahan ini
+
+5. buatkan issue.md yang berisi perencanaan untuk nanti
+di implementasikan oleh junior programmer atau ai
+model yang lebih murah.
+
+Isi dari planning nya adalah sebagai berikut :
+
+buat tabel users:
+id integer auto increment
+name varchar 255 not null
+email varchar 255 not null
+password varchar 255 not null (password merupakan
+hash dari bcrypt)
+created_at timestamp default current_timestamp
+
+buatkan API untuk registrasi user baru
+
+Endpoint : POST /api/users
+
+Request Body :
+
+"name" : "Dwi",
+"email" : "dwi@locahost",
+"password" : "rahasia"
+
+Response Body (Succees) :
+
+"data" : "OK"
+
+Response Body (Error) :
+
+"error" : "Email sudah terdaftar"
+
+Stuktur Folder di dalam src
+- routes : ini berisi routing elysia js
+- services : ini berisi logic bisnis aplikasi
+
+Struktur file
+- routes : menggunakan format misal users-route.ts
+- services : menggunakan format misal users-service.
+ts
+
+Jelaskan tahapan-tahapan yang harus dilakukan untuk
+mengimplementasikan fitur ini, anggap nanti yang
+mengimplementasikan adalah junior programmer atau
+model AI yang lebih murah
+
+6. submit issue.md sebagai github issue baru
+7. kerjakan issue tersebut dengan agen yg lebih murah
+8. buatkan pull request ke branch main di github atas perubahan ini
