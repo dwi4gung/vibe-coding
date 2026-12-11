@@ -8,5 +8,5 @@ export const env = {
   PORT: parsePort(process.env.PORT, 3000),
   NODE_ENV: process.env.NODE_ENV ?? "development",
   DATABASE_URL:
-    process.env.DATABASE_URL ?? "mysql://root:password@localhost:3306/app_db",
+    process.env.DATABASE_URL ?? "mysql://root:admin@localhost:3306/bun_app_db",
 } as const;
